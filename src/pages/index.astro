@@ -1,13 +1,20 @@
 ---
 import Base from '../layouts/Base.astro';
+import { getCollection } from 'astro:content';
 
 const materia = "Sistemas Operativos";
+const actividades = await getCollection('actividades');
 ---
 
 <Base titulo={`${materia} · Repertorio`}>
   <main>
     <h1>{materia}</h1>
-    <p>16 actividades · IL366 · 2026 B</p>
+    <p>{actividades.length} actividades · IL366 · 2026 B</p>
+    <ul>
+      {actividades.map((a) => (
+      <li>A{a.data.numero} · {a.data.titulo}</li>
+    ))}
+</ul>
   </main>
 </Base>
 
@@ -28,4 +35,5 @@ const materia = "Sistemas Operativos";
     font-size: 14px;
     color: var(--texto-suave);
   }
+  
 </style>
