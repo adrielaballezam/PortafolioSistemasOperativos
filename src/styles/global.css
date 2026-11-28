@@ -1,0 +1,25 @@
+/* Paleta y tipografías */
+:root {
+  --ciruela-900: #2A1D29;
+  --ciruela-700: #463043;
+  --malva: #8C5A79;
+  --dorado: #E3C48F;
+  --crema: #FBF7F4;
+  --rosa-claro: #F4ECEF;
+  --texto-suave: #C9B6C3;
+
+  --fuente-base: 'Sora', system-ui, sans-serif;
+  --fuente-mono: 'IBM Plex Mono', monospace;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(120% 80% at 50% 0%, var(--ciruela-700) 0%, var(--ciruela-900) 60%);
+  color: var(--rosa-claro);
+  font-family: var(--fuente-base);
+}

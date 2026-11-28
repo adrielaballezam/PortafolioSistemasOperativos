@@ -1,19 +1,31 @@
 ---
+import Base from '../layouts/Base.astro';
+
 const materia = "Sistemas Operativos";
-const autora = "Adriela Itzel Balleza Munguía";
 ---
 
-<html lang="es">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>{materia} · Repertorio</title>
-	</head>
-	<body>
-		<h1>{materia}</h1>
-		<p>Repertorio de actividades de {autora}</p>
-	</body>
-</html>
+<Base titulo={`${materia} · Repertorio`}>
+  <main>
+    <h1>{materia}</h1>
+    <p>16 actividades · IL366 · 2026 B</p>
+  </main>
+</Base>
+
+<style>
+  main {
+    text-align: center;
+    padding: 64px 24px 0;
+  }
+  h1 {
+    margin: 0;
+    font-size: 46px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+  }
+  p {
+    margin: 10px 0 0;
+    font-family: var(--fuente-mono);
+    font-size: 14px;
+    color: var(--texto-suave);
+  }
+</style>
